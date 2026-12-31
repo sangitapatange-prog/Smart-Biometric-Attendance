@@ -1,11 +1,10 @@
-# Smart-Biometric-Attendance
 🎯 Open-Source Smart Biometric Attendance System
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Cloud%20Ready-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![DeepFace](https://img.shields.io/badge/AI-DeepFace%20(ArcFace%20%2B%20RetinaFace)-00A67E?style=for-the-badge)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
-[![Status](https://img.shields.io/badge/Deployment-Live%20in%20Production-brightgreen?style=for-the-badge)]()
+![Status](https://img.shields.io/badge/Deployment-Live%20in%20Production-brightgreen?style=for-the-badge)
 A zero-cost, hardware-free biometric attendance framework engineered for schools, colleges, and small institutions that cannot afford proprietary biometric terminals or recurring SaaS subscriptions.
 Built, maintained, and actively deployed in production at Bhavan's GVM (Girdhardas Mohota Vidya Mandir), Hinganghat, Maharashtra, India, managing daily attendance for 46 faculty and staff members—and officially felicitated by the school administration.
 ---
@@ -90,8 +89,8 @@ Desktop Capture Utility	OpenCV (`CAP_DSHOW`), Python `threading`, `ctypes`, `qrc
 🚀 Quick Start (Self-Hosting Guide)
 1. Clone the Repository
 ```bash
-git clone https://github.com/sangitapatange-prog/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/sangitapatange-prog/Smart-Biometric-Attendance.git
+cd Smart-Biometric-Attendance
 ```
 2. Install Dependencies
 ```bash
