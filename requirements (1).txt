@@ -1,0 +1,14 @@
+streamlit==1.69.0
+opencv-python-headless
+numpy<2.5.5
+Pillow
+qrcode
+gspread>=6.0.0
+oauth2client
+pandas
+streamlit-geolocation
+geopy
+deepface
+tf-keras
+gTTS
+werkzeug
